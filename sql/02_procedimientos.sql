@@ -1,3 +1,8 @@
+-- Los archivos están en UTF-8: sin esta línea, en Windows se rompen las tildes
+SET NAMES utf8mb4;
+
+USE one_piece_tcg;
+
 -- =========================
 -- PROCEDIMIENTO COMPRAR CARTA
 -- =========================

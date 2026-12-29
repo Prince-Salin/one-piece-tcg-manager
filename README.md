@@ -30,8 +30,8 @@ Práctica final de **Programación + Bases de Datos (1.º DAW)**.
 1. Arranca MySQL (p. ej. desde el panel de XAMPP).
 2. Importa los scripts **en orden** (crean la BD `one_piece_tcg`):
    ```powershell
-   & "C:\xampp\mysql\bin\mysql.exe" -u root < "sql\01_schema.sql"
-   & "C:\xampp\mysql\bin\mysql.exe" -u root < "sql\02_procedimientos.sql"
+   & "C:\xampp\mysql\bin\mysql.exe" -u root -e "source sql/01_schema.sql"
+   & "C:\xampp\mysql\bin\mysql.exe" -u root -e "source sql/02_procedimientos.sql"
    ```
    También puedes importarlos desde phpMyAdmin (*Importar*).
 3. Comprueba la conexión en `src/proyecto/Conexion.java`: por defecto

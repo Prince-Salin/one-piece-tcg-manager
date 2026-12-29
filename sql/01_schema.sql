@@ -1,3 +1,6 @@
+-- Los archivos están en UTF-8: sin esta línea, en Windows se rompen las tildes
+SET NAMES utf8mb4;
+
 -- =========================
 -- CREAR BASE DE DATOS
 -- =========================
@@ -57,7 +60,9 @@ CREATE TABLE logs_sistema (
     accion ENUM(
         'REGISTRO',
         'COMPRA_CARTA',
-        'VENTA_CARTA'
+        'VENTA_CARTA',
+        'MODIFICACION',
+        'ELIMINACION'
     ) NOT NULL,
 
     detalles TEXT NOT NULL,
